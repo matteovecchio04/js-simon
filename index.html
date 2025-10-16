@@ -19,10 +19,13 @@
   <div class="d-flex vh-100 w-50 m-auto d-flex justify-content-center align-items-center flex-column">
     <!-- Countdown -->
     <div id="countdown" class="fs-1 fw-bolder"></div>
-    <p id="instructions">Memorizza i numeri entro il tempo limite!</p>
+    <p id="instructions" class="">Memorizza i numeri entro il tempo limite!</p>
+    <p id="afterInstructions" class="d-none">Scrivi tutti i numeri che ti ricordi!</p>
 
     <!-- Numbers -->
-    <ul id="numbers-list" class="d-flex gap-5 list-unstyled"></ul>
+    <ul id="numbers-list" class="d-flex gap-5 list-unstyled">
+      <li id="li"></li>
+    </ul>
 
     <!-- Form -->
     <form id="answers-form" class="d-none">
